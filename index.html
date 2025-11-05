@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>消しゴムマジックと拡散モデル</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="p-6 shadow-md flex justify-between items-center" data-aos="fade-down">
+    <h1 class="text-2xl font-bold">消しゴムマジック × 拡散モデル</h1>
+    <nav class="space-x-6 text-lg">
+      <a href="#method" class="hover:text-blue-300">方法論</a>
+      <a href="#history" class="hover:text-blue-300">歴史</a>
+      <a href="#accuracy" class="hover:text-blue-300">精度と限界</a>
+      <a href="#application" class="hover:text-blue-300">応用・最新動向</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-cover bg-center text-white text-center py-24" style="background-image: url('https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1500&q=80');" data-aos="zoom-in">
+    <div class="bg-black bg-opacity-50 py-10">
+      <h2 class="text-4xl font-bold mb-4">AIが描き直す、リアルな世界。</h2>
+      <p class="text-xl">拡散モデルとAIによる“消しゴムマジック”の進化を探る</p>
+    </div>
+  </section>
+
+  <!-- (1) 方法論 -->
+  <section id="method" class="max-w-5xl mx-auto p-8" data-aos="fade-up">
+    <h2 class="text-3xl font-semibold mb-6">(1) 方法論の説明・比較（りゅうせい・とわ）</h2>
+    <p class="mb-4">拡散モデルは、ノイズを加える「学習フェーズ」と、ノイズを取り除く「生成フェーズ」の2段階から構成されます。</p>
+    <ul class="list-disc pl-8 mb-6 space-y-2">
+      <li>学習フェーズでは、AIが画像がノイズで破壊されていく過程を理解し、「どう元に戻すか」を学習。</li>
+      <li>生成フェーズでは、AIがランダムノイズから意味のある画像を逆方向に生成。</li>
+    </ul>
+    <p class="mb-4">インペインティング（消しゴムマジック）応用では、マスク部分にノイズを注入し、周囲の文脈に沿って自然な形で補完を行います。</p>
+    <p class="font-semibold text-blue-700">→ 文脈理解・高リアリティ・多様な生成が可能。</p>
+  </section>
+
+  <!-- (2) 歴史 -->
+  <section id="history" class="bg-white py-10" data-aos="fade-up">
+    <div class="max-w-5xl mx-auto p-8">
+      <h2 class="text-3xl font-semibold mb-6">(2) 消しゴムマジックの歴史（ふうか）</h2>
+      <ol class="list-decimal pl-8 space-y-3">
+        <li>1970〜80年代：画像処理技術の研究開始。</li>
+        <li>1990年代：Photoshop登場。手動ツールによる消去。</li>
+        <li>2000年代：半自動化ツールでクリック消去が可能に。</li>
+        <li>2010年代〜：AI・機械学習導入。自動マスクと補完技術発展。</li>
+        <li>現在：GAN・拡散モデルによる自然な除去が誰でも可能に。</li>
+      </ol>
+      <p class="mt-4 text-gray-700">スマホでもAI消去が使える時代となり、一般ユーザーでも高精度な画像編集が簡単に行えます。</p>
+    </div>
+  </section>
+
+  <!-- (3) 精度と限界 -->
+  <section id="accuracy" class="max-w-5xl mx-auto p-8" data-aos="fade-up">
+    <h2 class="text-3xl font-semibold mb-6">(3) 精度や限界の解説（あの）</h2>
+    <p class="mb-4">AIによるインペインティングの精度は高いものの、まだいくつかの限界があります。</p>
+    <ul class="list-disc pl-8 space-y-2">
+      <li>構造理解不足により、建物や道路の整合性が崩れる。</li>
+      <li>影・反射の再現が難しく、物理的な整合性が欠ける。</li>
+      <li>繰り返し模様（タイル、布など）の再現精度が低い。</li>
+      <li>動画処理では時間的整合性が保てず、ちらつきが発生。</li>
+    </ul>
+    <p class="mt-4 font-semibold text-blue-700">→ 現在のAIは「意味理解」と「物理的整合性」が今後の課題。</p>
+  </section>
+
+  <!-- (4) 応用と最新動向 -->
+  <section id="application" class="bg-white py-10" data-aos="fade-up">
+    <div class="max-w-5xl mx-auto p-8">
+      <h2 class="text-3xl font-semibold mb-6">(4) 技術の応用や最新動向（あっきー）</h2>
+      <ul class="list-disc pl-8 space-y-3">
+        <li><strong>写真修復・復元：</strong>損傷した写真の修復に応用。</li>
+        <li><strong>不要物除去：</strong>プライバシー保護や資料用写真の加工に活用。</li>
+      </ul>
+      <p class="mt-4 text-gray-700">最新研究では、人の「美的感覚」に基づく強化学習や、高解像度・大規模マスク対応の技術が進化しています。</p>
+      <p class="font-semibold text-blue-700 mt-3">→ 人間らしい“違和感のない”補完を目指す時代へ。</p>
+    </div>
+  </section>
+
+  <!-- ギャラリー -->
+  <section class="max-w-6xl mx-auto py-12" data-aos="fade-up">
+    <h2 class="text-3xl font-semibold mb-8 text-center">📸 画像ギャラリー（クリックで消える！）</h2>
+    <div class="gallery grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 px-6">
+      <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=400&q=80" alt="cat" class="rounded-lg shadow-md">
+      <img src="https://images.unsplash.com/photo-1481349518771-20055b2a7b24?auto=format&fit=crop&w=400&q=80" alt="city" class="rounded-lg shadow-md">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=80" alt="forest" class="rounded-lg shadow-md">
+      <img src="https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=400&q=80" alt="ocean" class="rounded-lg shadow-md">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=400&q=80" alt="mountain" class="rounded-lg shadow-md">
+      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=400&q=80" alt="portrait" class="rounded-lg shadow-md">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="p-6 text-center mt-10" data-aos="fade-up">
+    <p class="text-sm">© 2025 消しゴムマジック研究チーム | 参考：近畿大学情報学部デザイン</p>
+  </footer>
+
+  <script>
+    AOS.init({ duration: 1000, once: true });
+
+    // クリックで画像を消す
+    document.querySelectorAll('.gallery img').forEach(img => {
+      img.addEventListener('click', () => {
+        img.classList.toggle('hidden');
+      });
+    });
+  </script>
+</body>
+</html>

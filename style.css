@@ -1,0 +1,5 @@
+    body { font-family: 'Noto Sans JP', sans-serif; }
+    header, footer { background-color: #002855; color: white; }
+    h2 { border-left: 6px solid #2563eb; padding-left: 10px; }
+    .gallery img { transition: opacity 0.6s ease, transform 0.3s ease; cursor: pointer; }
+    .gallery img.hidden { opacity: 0; transform: scale(0.8); }
